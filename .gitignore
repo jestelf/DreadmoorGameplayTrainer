@@ -1,0 +1,10 @@
+dist/
+build/
+__pycache__/
+*.exe
+*.dll
+*.zip
+*.obj
+*.lib
+*.exp
+*.pdb
